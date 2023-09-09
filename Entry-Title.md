@@ -1,0 +1,3 @@
+The entry title field is an optional field that allows the entry to have a custom name given to it.  The title is included when text search is used in review mode.  If this field is changed and either the **Enter** or **Tab** key is pressed, the associated entry in the sidebar will be displayed to show this new title name.
+
+If the title remains empty, Journaler will create a default name using prefix and suffix text along with the current date.  The prefix and suffix text can be changed within the application preferences, allowing you to customize the default name to suit your needs.
