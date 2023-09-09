@@ -1,0 +1,3 @@
+To help keep Journaler's writers inspired to write each day, the application contains some motivational features.  Of of those features in the daily inspirational quote.  Each day, a new, randomly selected quote will be displayed in the entry panel just below the tag entry area.
+
+The existence of the quote can be enabled/disabled in the application preferences window.  Additionally within preferences, you may choose whether this quotation is always displayed or whether it should disappear once writing begins on the entry itself.
