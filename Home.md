@@ -1,4 +1,4 @@
 Welcome to the Journaler wiki!
 
-* [[Documentation]]
+* [[Documentation|Table of Contents]]
 * [[FAQ]]
