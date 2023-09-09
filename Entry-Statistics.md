@@ -1,0 +1,5 @@
+The entry statistics bar display the total number of characters and words that have been written in the currently displayed entry.  If a writing goal is enabled within application preferences, that goal will also be displayed next to the associated statistic value to help you achieve your daily writing goals.  Once your daily writing goal has been accomplished, the goal value will be replaced with the text "Achieved".  Any entries with achieved writing goals will be remembered by Journaler's award system and may cause awards to be achieved.  
+
+## Awards System
+
+These writing awards can be viewed at any time by clicking on the global menu button in the header bar and selecting the **View Awards** option.  This will display a view of all achievable awards along with achieved awards and progress made toward achieving awards that have not been won yet.
