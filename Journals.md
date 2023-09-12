@@ -17,5 +17,8 @@ To view/change the journal detail panel contents for a journal, switch to that j
 - Hidden:  If this option is activated, the journal will be hidden from the journal sidebar and will also be hidden from the journal list in Review Mode.
 - Delete:  Clicking this button and confirming the deletion will permanently remove the journal from your filesystem.  This option is non-recoverable from Journaler's perspective, so use this option with caution.
 
+## Trash
 
-Additionally, journals can be in the hidden or shown states.  Hiding a journal might be useful if the user is no longer interested in writing to a journal but also wants keep it for 
+A special journal is called "Trash" which cannot be deleted by the user.  Journal entries from other journals can be "Trashed" which will move those entries from their respective journal to the Trash journal.  Entries moved to the Trash have a memory of which journal they came from before the move, allowing the user to un-trash the file back to the original journal.  If the original journal is deleted and the trashed entry is restored, a new journal with the same name will be created and the entry will be moved to it.
+
+The Trash journal can also be told to empty its contents which will permanently remove all entries.  This operation cannot be undone by Journaler, so use this function with caution.
