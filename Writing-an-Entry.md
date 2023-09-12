@@ -7,7 +7,11 @@ Every journal entry can consist of the following pieces of information:
 - Text (required)
 - Images (optional)
 
-The text portion of the entry is the primary input.  The text can be formatted using Markdown syntax.  Markdown syntax will be automatically highlighted when it is input.  The following formatting can be applied:
+The text portion of the entry is the primary input.
+
+## Markdown Support
+
+The text can be formatted using Markdown syntax.  Markdown syntax will be automatically highlighted when it is input.  The following formatting can be applied:
 
 ### Bold
 
